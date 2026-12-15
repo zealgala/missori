@@ -1,0 +1,6 @@
+# sha1.py
+import hashlib
+
+msg = input("Enter message: ")
+h = hashlib.sha1(msg.encode()).hexdigest()
+print("SHA-1 hash:", h)
